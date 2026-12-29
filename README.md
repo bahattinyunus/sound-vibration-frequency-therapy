@@ -1,8 +1,5 @@
 # 〰️ Titreşim: Evrensel Ses, Kutsal Kelâm ve Frekans Terapisi
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 <p align="center">
   <img src="assets/banner.jpg" alt="Titreşim Banner" width="100%" style="border-radius: 8px;">
 </p>
